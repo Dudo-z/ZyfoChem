@@ -1,0 +1,17 @@
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.zyfc
+*.mol
+*.sdf
+*.smi
+*.smiles
+*.log
+*.zip
+node_modules/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

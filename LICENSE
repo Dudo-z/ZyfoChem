@@ -1,0 +1,30 @@
+ZyfoChem Free Use License 1.0
+Copyright (c) 2026 Zyf
+
+Scope
+This license covers only original ZyfoChem software and documentation
+owned by Zyf. Third-party materials remain under their respective licenses.
+Nothing here limits rights granted under those licenses. See
+THIRD_PARTY_NOTICES.md and the licenses directory.
+
+Permission
+Individuals and organizations worldwide may download, install and run
+the unmodified application free of charge for personal, educational,
+research and professional purposes, including internal commercial use.
+You may make copies for installation within your organization and for
+backup. Keep all copyright, license and attribution notices intact.
+This license places no restrictions on your own drawings, data or exports.
+
+Other uses
+Modification, redistribution outside your organization, resale, sublicensing
+and offering the original software as a hosted service require separate
+permission from Zyf. This does not limit rights under applicable law or
+the GitHub Terms of Service, including viewing and forking on GitHub.
+All other rights in the original material are reserved.
+
+Disclaimer
+The software is provided as is, without warranties of any kind, including
+merchantability, fitness for a particular purpose, accuracy and noninfringement.
+Verify chemical structures and calculated results independently. To the
+extent permitted by law, Zyf is not liable for damages arising from use of
+the software or inability to use it.
